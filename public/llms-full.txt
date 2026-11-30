@@ -129,3 +129,19 @@
 - 咨询预约：https://pallas1.com/#contact
 - 邮箱沟通：mail@finikz.com
 - 电话 / 微信：13751870325（Beto 罗先生）
+
+### 本地化不只找到当地达人：信任从“谁在说”开始
+- **发布日期**：2026-11-30
+- **文章链接**：https://pallas1.com/insights/creator-trust-disclosure-2026-11-30
+- **主题**：以欧洲创作者营销披露监测、文化共创实践和欧盟 Digital Fairness Act 提案，分析出海品牌如何把本地创作者合作纳入信任治理。
+- **核心事实**：EASA 于 2026-11-26 发布研究，分析 533,620 条内容和 34,605 位创作者，涉及奥地利、比利时、法国、德国、希腊、匈牙利、意大利、荷兰、罗马尼亚，以及 Instagram、TikTok、YouTube Shorts；数据监测期为 2026 年 1—3 月。只有 59,043 条高置信度商业内容纳入披露率分析。受 AdEthics 培训创作者的披露率为 75%，各粉丝层级为 72%—82%；未培训创作者为 40%—61%。
+- **证据边界**：研究显示培训与披露率之间存在正向关联，但未隔离其他影响因素，不能表述为培训导致了全部差异；研究不测量品牌认知、信任或销售效果，披露率也不等同法律合规率。
+- **文化共创材料**：微博 Social 营销 2026-11-25 报道披露潮玩品牌“超级元气工场”与非遗大师合作，将新加坡万代兰与玉兰融入定制蜡染 IP，并结合现场拍卖和线上销售。报道未披露执行日期或独立成效，作为平台自述实践观察，不推断商业结果。
+- **政策观察**：欧盟委员会 2026-11-11 提出 Digital Fairness Act，涉及网红商业内容披露、暗黑模式、误导性价格、未成年人个性化广告与订阅取消机制。此为提案，尚不是生效新法规。
+- **咨询启示**：围绕国家、语言社群、渠道、创作者角色、商业关系披露、内容权利、产品主张和转化测量建立本地信任地图；先做小规模本地创作者内容试点，再根据理解度、可信度、合格线索和转化决定扩量。
+- **原始资料**：
+  - EASA 研究发布页：https://www.easa-alliance.org/news/european-influencer-marketing-sweep-2026/
+  - EASA 研究报告：https://www.easa-alliance.org/wp-content/uploads/2026/11/EASA-IM-Sweep-2026-Report.pdf
+  - 微博 Social 营销报道：https://finance.sina.com.cn/wm/2026-11-25/doc-inizxxye8602888.shtml
+  - 欧盟委员会 Digital Fairness Act：https://commission.europa.eu/law/law-topic/consumer-protection-law/digital-fairness-act_en
+
