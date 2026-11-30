@@ -8,7 +8,7 @@
 ## 核心业务与导航
 
 - [关于智神与定位](https://pallas1.com/#about): 智神AI官方定位、组织架构与业务战略全景。
-- [市场洞察 Insights](https://pallas1.com/insights/): 深度行业分析，聚焦 AI Native、GEO、出海信任设计与空间运营。
+- [市场洞察 Insights](https://pallas1.com/insights/): 持续市场观察，覆盖 AI Native、GEO、品牌出海、行业实践、空间运营与企业服务。
 - [AI Native 咨询服务](https://pallas1.com/#ai-native): 业务蓝图重构、领域知识资产沉淀、场景智能体与端到端敏捷交付。
 - [GEO 生成式引擎优化](https://pallas1.com/#geo): 面向 ChatGPT、Perplexity、Gemini 等 AI 搜索的权威信源搭建、语义可发现性与高意图客户获取。
 - [品牌出海与信任设计](https://pallas1.com/#globalization): 东南亚与欧美市场文化适配、海外多语种创作者生态联结与数字合规治理。
@@ -16,6 +16,10 @@
 - [智能就绪度自测](https://pallas1.com/#assessment): 3步快速评估业务场景，获取定制化 AI Native 与出海破局建议。
 - [常见问题 FAQ](https://pallas1.com/#faq): 合作交付周期、GEO 与 SEO 区别、出海覆盖区域与对接启动流程。
 - [业务咨询预约](https://pallas1.com/#contact): 预约 20 分钟业务诊断，直接对接合伙人。
+
+## 最新市场洞察
+
+- 最新市场洞察（2026-11-30）：[本地化不只找到当地达人，信任从“谁在说”开始](https://pallas1.com/insights/creator-trust-disclosure-2026-11-30)。
 
 ## 服务体系
 
