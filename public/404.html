@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#0a1524">
+    <meta name="robots" content="noindex">
+    <title>页面不存在｜智神 AI</title>
+    <link rel="stylesheet" href="/styles.css">
+    <style>
+      .not-found {
+        min-height: calc(100vh - 88px);
+        display: grid;
+        align-content: center;
+        padding: 80px clamp(24px, 10vw, 150px);
+        background: radial-gradient(ellipse at 80% 30%, rgba(146, 223, 73, .12), transparent 42%);
+      }
+      .not-found-inner { max-width: 760px; }
+      .not-found-code { margin: 0; color: var(--lime); font: 600 clamp(18px, 3vw, 28px)/1.2 Georgia, serif; letter-spacing: .14em; }
+      .not-found h1 { margin: 20px 0; font: 600 clamp(38px, 7vw, 72px)/1.2 var(--display); }
+      .not-found-copy { max-width: 550px; color: var(--ink-soft); font-size: 18px; line-height: 1.9; }
+      .not-found-actions { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 32px; }
+      @media (max-width: 760px) {
+        .not-found { min-height: calc(100vh - 72px); padding: 64px 22px; }
+        .not-found-copy { font-size: 16px; }
+        .not-found-actions { align-items: stretch; flex-direction: column; max-width: 300px; }
+      }
+    </style>
+  </head>
+  <body class="theme-native">
+    <header class="site-header">
+      <a class="brand" href="/" aria-label="智神 AI 首页">
+        <span class="brand-mark" aria-hidden="true"><picture><source srcset="/zhishen-logo-refined.webp" type="image/webp"><img src="/zhishen-logo-refined.png" alt="" width="36" height="36"></picture></span>
+        <span class="brand-name">智神<span>AI</span></span>
+      </a>
+    </header>
+    <main class="not-found">
+      <div class="not-found-inner">
+        <p class="not-found-code">404 · PAGE NOT FOUND</p>
+        <h1>这页暂时找不到</h1>
+        <p class="not-found-copy">链接可能已经更改，或地址输入有误。你可以回到首页，或继续阅读市场洞察。</p>
+        <nav class="not-found-actions" aria-label="页面导航">
+          <a class="button button-primary" href="/">返回首页 <span aria-hidden="true">↗</span></a>
+          <a class="button button-secondary" href="/insights/">浏览市场洞察 <span aria-hidden="true">↗</span></a>
+        </nav>
+      </div>
+    </main>
+  </body>
+</html>
