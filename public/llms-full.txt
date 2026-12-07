@@ -145,3 +145,18 @@
   - 微博 Social 营销报道：https://finance.sina.com.cn/wm/2026-11-25/doc-inizxxye8602888.shtml
   - 欧盟委员会 Digital Fairness Act：https://commission.europa.eu/law/law-topic/consumer-protection-law/digital-fairness-act_en
 
+### 在马来西亚，广告披露也要“说当地的话”
+- **发布日期**：2026-12-07
+- **文章链接**：https://pallas1.com/insights/malaysia-influencer-localization-2026-12-07
+- **本期材料**：
+  - 马来西亚通讯与多媒体内容论坛（CMCF）于 2026-12-01 发布《Influencer Guidelines》。这是《内容规范》的补充性行业自律指导，不是独立新法；适用法律和专项规则仍须另行遵守。
+  - 指引提出创作者营销披露应使用与推广信息相同的语言；多语帖子应考虑在各语言版本中披露，或使用不同语言受众都能合理理解的表达。视频、音频和直播的披露应适配形式；直播应避免中途加入的观众错过。口播推荐应采用受众能听见的方式披露。
+  - 指引区分 AI 使用情形：可能实质影响受众理解的合成产品演示、见证、代言人或声音等应清楚披露；常规文本翻译和字幕本身不必单独披露，AI 不应编造产品使用体验或效果。
+  - Xtep 于 2026-11-03 发布品牌消息，称其在马来西亚柔佛州新山的跑步旗舰店于 2026-11-01 开幕。官网自述门店约 600 平方米，配套跑步训练与本地社群活动，并向柔佛州体育理事会捐赠价值 RM20,000 的装备；未发布独立效果数据。
+- **分析判断**：广告披露是多语内容体验的一部分，品牌应在创作者 brief、口播、字幕、直播、转发和 AI 素材审稿中同步规划。
+- **服务启示**：为目标市场建立语言与渠道地图、披露用语清单、内容和 AI 素材审核点；用不同语言受众对商业关系的识别度、品牌主张理解度、可信线索与转化复盘本地化，而不是只看曝光。
+- **政策提案**：本文未提出公共政策建议；以上属于企业执行与咨询服务设计建议。
+- **原始资料**：
+  - CMCF, *Influencer Guidelines*, 发布于 2026-12-01：https://contentforum.my/wp-content/uploads/2026/12/Influencer-Guidelines.pdf
+  - CMCF 发布前公告，2026-10-22：https://contentforum.my/new-influencer-guidelines-put-responsibility/
+  - Xtep 官方消息，发布于 2026-11-03；开幕于 2026-11-01：https://www.globalxtep.com/news/xtep-establishes-a-running-base-in-johor-bahru-with-new-flagship-and-youth-sports-empowerment-initiative/
