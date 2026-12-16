@@ -160,3 +160,13 @@
   - CMCF, *Influencer Guidelines*, 发布于 2026-12-01：https://contentforum.my/wp-content/uploads/2026/12/Influencer-Guidelines.pdf
   - CMCF 发布前公告，2026-10-22：https://contentforum.my/new-influencer-guidelines-put-responsibility/
   - Xtep 官方消息，发布于 2026-11-03；开幕于 2026-11-01：https://www.globalxtep.com/news/xtep-establishes-a-running-base-in-johor-bahru-with-new-flagship-and-youth-sports-empowerment-initiative/
+
+### 企业 AI Native 落地：把团队 SOP 重构为可验收的多智能体管线
+- **发布日期**：2026-12-16
+- **文章链接**：https://pallas1.com/insights/ai-strategy-multi-agent-sop-2026-12-16
+- **核心观点**：企业 Multi-Agent 落地的关键不在堆叠聊天窗口，而在于将 SOP 拆解为“只读取证层—结构化生产层—确定性门禁层”三段式管线，并以单一权威状态源替代口头交接。
+
+### B2B 出海的 GEO 就绪度：让生成式引擎稳定引用你的官方结论
+- **发布日期**：2026-12-16
+- **文章链接**：https://pallas1.com/insights/geo-citation-readiness-2026-12-16
+- **核心观点**：B2B 出海独立站需从关键词堆砌转向可抽取、可核验的 GEO 架构：首屏给出 2–3 句直接结论，用标准 HTML 对比表与一致的 JSON-LD 替代空泛修辞，并维护准确的 `llms-full.txt` 与多语 `hreflang` 互指。
