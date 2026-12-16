@@ -19,8 +19,10 @@
 
 ## 最新市场洞察
 
-- 最新市场洞察（2026-12-07）：[在马来西亚，广告披露也要“说当地的话”](https://pallas1.com/insights/malaysia-influencer-localization-2026-12-07)。马来西亚 CMCF 创作者营销自律指引提出披露语言应与推广内容相匹配；结合 Xtep 柔佛社群运营案例，讨论多语内容与本地信任治理。
-- 上一期（2026-11-30）：[本地化不只找到当地达人，信任从“谁在说”开始](https://pallas1.com/insights/creator-trust-disclosure-2026-11-30)。
+- 最新市场洞察（2026-12-16）：[企业 AI Native 落地：把团队 SOP 重构为可验收的多智能体管线](https://pallas1.com/insights/ai-strategy-multi-agent-sop-2026-12-16)。拆解只读取证、结构化生产与确定性验收三段式执行管线及单一状态源交接。
+- 同日发布（2026-12-16）：[B2B 出海的 GEO 就绪度：让生成式引擎稳定引用你的官方结论](https://pallas1.com/insights/geo-citation-readiness-2026-12-16)。从首屏直接结论、对比表与 Schema 一致性到 `llms-full.txt` 与多语 `hreflang` 互指。
+- 往期（2026-12-07）：[在马来西亚，广告披露也要“说当地的话”](https://pallas1.com/insights/malaysia-influencer-localization-2026-12-07)。马来西亚 CMCF 创作者营销自律指引提出披露语言应与推广内容相匹配；结合 Xtep 柔佛社群运营案例，讨论多语内容与本地信任治理。
+- 往期（2026-11-30）：[本地化不只找到当地达人，信任从“谁在说”开始](https://pallas1.com/insights/creator-trust-disclosure-2026-11-30)。
 
 ## 服务体系
 
