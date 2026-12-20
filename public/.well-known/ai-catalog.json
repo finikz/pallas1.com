@@ -1,0 +1,35 @@
+{
+  "$schema": "https://agentready.org/schemas/ai-catalog.v1.json",
+  "version": "1.0",
+  "site": {
+    "name": "智神AI（Pallas AI）",
+    "url": "https://pallas1.com/",
+    "description": "智神AI（Pallas AI）是智神实业旗下的人工智能与品牌出海战略咨询机构，以 GEO（生成式引擎优化）获客为切入点，协助企业推进 AI Native 组织能力重构与品牌出海本地化信任设计。"
+  },
+  "resources": [
+    {
+      "rel": "llms-txt",
+      "url": "https://pallas1.com/llms.txt",
+      "type": "text/plain; charset=utf-8",
+      "title": "Curated LLM index of key pages"
+    },
+    {
+      "rel": "llms-full-txt",
+      "url": "https://pallas1.com/llms-full.txt",
+      "type": "text/plain; charset=utf-8",
+      "title": "Full LLM knowledge base and insights archive"
+    },
+    {
+      "rel": "sitemap",
+      "url": "https://pallas1.com/sitemap.xml",
+      "type": "application/xml",
+      "title": "Canonical XML Sitemap"
+    },
+    {
+      "rel": "documentation",
+      "url": "https://pallas1.com/insights/",
+      "type": "text/html; charset=utf-8",
+      "title": "市场洞察 Insights — AI Native、GEO 与品牌出海研究"
+    }
+  ]
+}
