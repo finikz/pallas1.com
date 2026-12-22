@@ -52,7 +52,7 @@ const pageMeta = {
     url: "https://pallas1.com/?lang=en",
     websiteDescription: "The official Pallas AI website. It leads with GEO customer acquisition and presents AI Native consulting and industry project experience.",
     slogan: "Ideas into action",
-    alternateName: ["智神AI", "智神 AI", "Pallas"],
+    alternateName: ["智神", "Pallas AI", "智神AI", "智神 AI", "Pallas"],
   },
 };
 
