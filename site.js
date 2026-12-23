@@ -58,26 +58,21 @@ const pageMeta = {
 
 const structuredDataScript = document.querySelector('script[type="application/ld+json"]');
 const structuredDataZh = structuredDataScript.textContent;
-let structuredData = JSON.parse(structuredDataZh);
-
-function graphNode(type) {
-  return structuredData["@graph"].find((node) => node["@type"] === type);
-}
 
 function applyStructuredData(isEnglish) {
   if (!isEnglish) {
-    structuredData = JSON.parse(structuredDataZh);
     structuredDataScript.textContent = structuredDataZh;
     return;
   }
 
+  const structuredData = JSON.parse(structuredDataZh);
+  const graphNode = (type) => structuredData["@graph"].find((node) => node["@type"] === type);
   const metadata = pageMeta.en;
   const organization = graphNode("Organization");
   const website = graphNode("WebSite");
   const page = graphNode("WebPage");
   organization.name = "Pallas AI";
   organization.alternateName = metadata.alternateName;
-  organization.description = metadata.description;
   organization.slogan = metadata.slogan;
   if (organization.hasOfferCatalog) {
     organization.hasOfferCatalog.name = "Pallas AI Core Services";
@@ -115,6 +110,11 @@ function applyStructuredData(isEnglish) {
   page.name = metadata.title;
   page.description = metadata.description;
   page.inLanguage = metadata.lang;
+
+  const featured = graphNode("Article");
+  if (featured?.alternativeHeadline) {
+    [featured.headline, featured.alternativeHeadline] = [featured.alternativeHeadline, featured.headline];
+  }
 
   const faq = graphNode("FAQPage");
   if (faq && faq.mainEntity) {

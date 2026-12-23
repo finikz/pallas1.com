@@ -37,8 +37,7 @@ if (!fs.existsSync(catalogPath)) {
   }
 }
 
-function extractJsonLd(htmlPath) {
-  const html = fs.readFileSync(htmlPath, "utf8");
+function extractJsonLd(htmlPath, html = fs.readFileSync(htmlPath, "utf8")) {
   const matches = [...html.matchAll(/<script\s+type="application\/ld\+json">([\s\S]*?)<\/script>/gi)];
   if (matches.length === 0) {
     errors.push(`Missing JSON-LD in ${path.relative(rootDir, htmlPath)}`);
@@ -54,38 +53,63 @@ function extractJsonLd(htmlPath) {
   }).filter(Boolean);
 }
 
-const distIndexPath = path.join(rootDir, "dist", "index.html");
-if (!fs.existsSync(distIndexPath)) {
-  errors.push("Missing dist/index.html");
-} else {
-  const indexSchemas = extractJsonLd(distIndexPath);
-  const orgNode = indexSchemas.flatMap((s) => s["@graph"] || [s]).find((n) => n["@type"] === "Organization");
-  if (!orgNode) {
-    errors.push("Missing Organization schema in dist/index.html");
-  } else {
-    const alts = Array.isArray(orgNode.alternateName) ? orgNode.alternateName : [];
-    if (!alts.includes("智神") || !alts.includes("Pallas AI")) {
-      errors.push("Organization.alternateName in dist/index.html must include 智神 and Pallas AI");
-    }
-  }
-}
-
+const organizationId = "https://pallas1.com/#organization";
+const articles = new Map();
+const articleFields = ["@id", "headline", "alternativeHeadline", "datePublished", "dateModified", "inLanguage"];
 const insightsDir = path.join(rootDir, "dist", "insights");
 if (fs.existsSync(insightsDir)) {
   for (const entry of fs.readdirSync(insightsDir, { withFileTypes: true })) {
-    if (!entry.isFile() || !entry.name.endsWith(".html")) continue;
+    if (!entry.isFile() || entry.name === "index.html" || !entry.name.endsWith(".html")) continue;
     const filePath = path.join(insightsDir, entry.name);
     const schemas = extractJsonLd(filePath);
-    if (entry.name === "index.html") continue;
     const article = schemas.flatMap((s) => s["@graph"] || [s]).find((n) => n["@type"] === "Article");
     if (!article) {
       errors.push(`Missing Article schema in dist/insights/${entry.name}`);
       continue;
     }
-    for (const field of ["headline", "datePublished", "dateModified", "author", "publisher"]) {
+    const url = `https://pallas1.com/insights/${path.basename(entry.name, ".html")}`;
+    articles.set(url, article);
+    if (article.mainEntityOfPage !== url || article["@id"] !== url + "#article") {
+      errors.push(`Article URL mismatch in dist/insights/${entry.name}`);
+    }
+    for (const field of articleFields) {
       if (!article[field]) {
         errors.push(`Missing Article.${field} in dist/insights/${entry.name}`);
       }
+    }
+    if (article.author?.["@id"] !== organizationId || article.publisher?.["@id"] !== organizationId) {
+      errors.push(`Invalid Article organization in dist/insights/${entry.name}`);
+    }
+  }
+}
+
+for (const file of ["dist/index.html", "dist/insights/index.html"]) {
+  if (!fs.existsSync(file)) {
+    errors.push(`Missing ${file}`);
+    continue;
+  }
+  const html = fs.readFileSync(file, "utf8");
+  const graph = extractJsonLd(file, html).flatMap((s) => s["@graph"] || [s]);
+  const org = graph.find((n) => n["@type"] === "Organization");
+  const aliases = org?.alternateName;
+  if (org?.["@id"] !== organizationId || !Array.isArray(aliases) || !aliases.includes("智神") || !aliases.includes("Pallas AI")) {
+    errors.push(`Missing Organization or bilingual aliases in ${file}`);
+  }
+  const page = graph.find((n) => ["WebPage", "CollectionPage"].includes(n["@type"]));
+  const parts = [page?.hasPart].flat().filter(Boolean);
+  const cards = [...html.matchAll(/<a\b(?=[^>]*\bclass="(?:market-insights-card|insight-card)")[^>]*\bhref="([^"]+)"/g)];
+  const summaries = graph.filter((n) => n["@type"] === "Article");
+  if (!cards.length || cards.length !== summaries.length || cards.length !== parts.length) {
+    errors.push(`Article count must match visible cards in ${file}`);
+  }
+  for (const [, href] of cards) {
+    const url = "https://pallas1.com" + href;
+    const detail = articles.get(url);
+    const summary = summaries.find((n) => n.mainEntityOfPage === url);
+    if (!detail || !summary || !parts.some((part) => part["@id"] === detail["@id"]) ||
+        articleFields.some((key) => summary[key] !== detail[key]) ||
+        summary.author?.["@id"] !== organizationId || summary.publisher?.["@id"] !== organizationId) {
+      errors.push(`Article schema mismatch for ${href} in ${file}`);
     }
   }
 }
@@ -96,4 +120,4 @@ if (errors.length > 0) {
   process.exit(1);
 }
 
-console.log("pallas1.com build hygiene & ai-catalog verification passed.");
+console.log("pallas1.com build hygiene, ai-catalog and Organization/Article verification passed.");
