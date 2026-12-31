@@ -23,19 +23,66 @@
   <title>企业 AI Native 落地：把团队 SOP 重构为可验收的多智能体管线｜智神AI</title>
   <script type="application/ld+json">
   {
-    "@context":"https://schema.org",
-    "@type":"Article",
-    "@id":"https://pallas1.com/insights/ai-strategy-multi-agent-sop-2026-12-16#article",
-    "headline":"企业 AI Native 落地：把团队 SOP 重构为可验收的多智能体管线",
-    "alternativeHeadline":"AI at Work: Turning Team SOPs into Multi-Agent Workflows with Clear Acceptance Criteria",
-    "description":"围绕企业 AI Strategy 与 Multi-Agent 工程落地，拆解检索取证、结构化生产与确定性门禁三段式 SOP 设计。",
-    "datePublished":"2026-12-16",
-    "dateModified":"2026-12-16",
-    "inLanguage":"zh-CN",
-    "image":"https://pallas1.com/zhishen-logo-refined.png",
-    "author":{"@type":"Organization","@id":"https://pallas1.com/#organization","name":"智神AI","alternateName":["智神","Pallas AI","智神 AI","Pallas"],"url":"https://pallas1.com/"},
-    "publisher":{"@type":"Organization","@id":"https://pallas1.com/#organization","name":"智神AI","alternateName":["智神","Pallas AI","智神 AI","Pallas"],"url":"https://pallas1.com/","logo":{"@type":"ImageObject","url":"https://pallas1.com/zhishen-logo-refined.png"}},
-    "mainEntityOfPage":"https://pallas1.com/insights/ai-strategy-multi-agent-sop-2026-12-16"
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://pallas1.com/#organization",
+        "name": "智神AI",
+        "alternateName": [
+          "智神",
+          "Pallas AI",
+          "智神 AI",
+          "Pallas"
+        ],
+        "url": "https://pallas1.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://pallas1.com/zhishen-logo-refined.png"
+        }
+      },
+      {
+        "@type": "Article",
+        "@id": "https://pallas1.com/insights/ai-strategy-multi-agent-sop-2026-12-16#article",
+        "headline": "企业 AI Native 落地：把团队 SOP 重构为可验收的多智能体管线",
+        "alternativeHeadline": "AI at Work: Turning Team SOPs into Multi-Agent Workflows with Clear Acceptance Criteria",
+        "description": "围绕企业 AI Strategy 与 Multi-Agent 工程落地，拆解检索取证、结构化生产与确定性门禁三段式 SOP 设计。",
+        "datePublished": "2026-12-16",
+        "dateModified": "2026-12-16",
+        "inLanguage": "zh-CN",
+        "image": "https://pallas1.com/zhishen-logo-refined.png",
+        "author": {
+          "@id": "https://pallas1.com/#organization"
+        },
+        "publisher": {
+          "@id": "https://pallas1.com/#organization"
+        },
+        "mainEntityOfPage": "https://pallas1.com/insights/ai-strategy-multi-agent-sop-2026-12-16"
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://pallas1.com/insights/ai-strategy-multi-agent-sop-2026-12-16#faq",
+        "inLanguage": "zh-CN",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "团队第一次改造 SOP，怎么选试点？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "选一条高频且交付标准明确的流程，例如每周行业简报。先定好输入模板和自动校验脚本，再扩展到多岗位协作。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "怎样让不同岗位查到同一份验收结果？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "团队统一选用一处看板、多维表格或 Git 仓库，按任务 ID 记录交付路径、阻塞原因和验收结论。交接时只需说明记录位置和任务边界。"
+            }
+          }
+        ]
+      }
+    ]
   }
   </script>
   <!-- Google tag (gtag.js) -->
@@ -90,6 +137,17 @@
       <article class="prose">
         <p class="lead">很多企业启动 AI 转型时，习惯让员工在聊天框里“一人带几个助手”并行写方案、做调研、改代码。短期内看似提速，但在跨部门协作与交付阶段，上下文漂移、口径冲突和重复核对很快会吞噬掉最初的效率红利。</p>
 
+        <div class="table-wrap">
+          <table aria-label="多智能体 SOP 摘要">
+            <tbody>
+              <tr><th scope="row">适用场景</th><td>每周行业简报、多语内容本地化等高频且交付标准明确的工作。</td></tr>
+              <tr><th scope="row">核心结论</th><td>把取证、生产和验收分开，让所有参与者在同一处查看任务进度。</td></tr>
+              <tr><th scope="row">关键边界</th><td>取证时只读原始资料，区分已核实的事实和信息缺口。生产时只依据简报。</td></tr>
+              <tr><th scope="row">验收标准</th><td>用构建脚本、Schema 校验、链接检查和单元测试验收，未通过就退回。</td></tr>
+            </tbody>
+          </table>
+        </div>
+
         <section id="bottleneck">
           <p class="section-kicker">01 / EXECUTION BOTTLENECK</p>
           <h2>为什么“多开窗口”不等于 Multi-Agent</h2>
@@ -117,6 +175,15 @@
           <p class="section-kicker">04 / PALLAS PRACTICE</p>
           <h2>企业团队的下一步落地顺序</h2>
           <p>建议从一条高频、产出标准明确的流程切入（例如每周行业简报、多语内容本地化或站内 SEO 巡检），先固化输入模板与自动化校验脚本，再逐步扩展到多岗位协同，让每次人机协作都沉淀为可复用的组织资产。</p>
+        </section>
+
+        <section id="faq">
+          <p class="section-kicker">05 / FAQ</p>
+          <h2>常见问题</h2>
+          <h3>团队第一次改造 SOP，怎么选试点？</h3>
+          <p>选一条高频且交付标准明确的流程，例如每周行业简报。先定好输入模板和自动校验脚本，再扩展到多岗位协作。</p>
+          <h3>怎样让不同岗位查到同一份验收结果？</h3>
+          <p>团队统一选用一处看板、多维表格或 Git 仓库，按任务 ID 记录交付路径、阻塞原因和验收结论。交接时只需说明记录位置和任务边界。</p>
         </section>
 
         <section class="article-sources" aria-label="相关阅读">

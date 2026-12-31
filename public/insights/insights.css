@@ -130,6 +130,12 @@
 .insight-page .prose { color: var(--ink); font-size: 15px; line-height: 1.95; }
 .insight-page .prose p { margin: 0 0 19px; }
 .insight-page .prose .lead { margin-bottom: 38px; color: var(--teal); font: 500 20px/1.8 var(--display); }
+.insight-page .prose .table-wrap { margin-bottom: 38px; overflow-x: auto; }
+.insight-page .prose table { width: 100%; border-collapse: collapse; font-size: 1rem; line-height: 1.65; }
+.insight-page .prose th,
+.insight-page .prose td { padding: 10px clamp(8px, 2vw, 16px); border: 1px solid var(--line); text-align: left; vertical-align: top; }
+.insight-page .prose th { color: var(--teal); white-space: nowrap; }
+.insight-page .prose td { overflow-wrap: anywhere; }
 .insight-page .prose section { padding-top: 8px; margin: 0 0 46px; scroll-margin-top: 100px; }
 .insight-page .prose .section-kicker { margin: 0 0 9px; color: var(--coral); font-size: 9px; }
 .insight-page .prose h2 { margin: 0 0 18px; color: var(--ink); font: 600 29px/1.45 var(--display); }

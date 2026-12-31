@@ -23,19 +23,66 @@
   <title>B2B 出海的 GEO 就绪度：让生成式引擎稳定引用你的官方结论｜智神AI</title>
   <script type="application/ld+json">
   {
-    "@context":"https://schema.org",
-    "@type":"Article",
-    "@id":"https://pallas1.com/insights/geo-citation-readiness-2026-12-16#article",
-    "headline":"B2B 出海的 GEO 就绪度：让生成式引擎稳定引用你的官方结论",
-    "alternativeHeadline":"GEO for Global B2B Brands: Helping AI Search Engines Consistently Cite Your Official Answers",
-    "description":"系统说明 B2B 出海独立站如何通过首屏直接结论、结构化对比表、FAQ Schema 与机器可读索引提升生成式引擎引用稳定性。",
-    "datePublished":"2026-12-16",
-    "dateModified":"2026-12-16",
-    "inLanguage":"zh-CN",
-    "image":"https://pallas1.com/zhishen-logo-refined.png",
-    "author":{"@type":"Organization","@id":"https://pallas1.com/#organization","name":"智神AI","alternateName":["智神","Pallas AI","智神 AI","Pallas"],"url":"https://pallas1.com/"},
-    "publisher":{"@type":"Organization","@id":"https://pallas1.com/#organization","name":"智神AI","alternateName":["智神","Pallas AI","智神 AI","Pallas"],"url":"https://pallas1.com/","logo":{"@type":"ImageObject","url":"https://pallas1.com/zhishen-logo-refined.png"}},
-    "mainEntityOfPage":"https://pallas1.com/insights/geo-citation-readiness-2026-12-16"
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://pallas1.com/#organization",
+        "name": "智神AI",
+        "alternateName": [
+          "智神",
+          "Pallas AI",
+          "智神 AI",
+          "Pallas"
+        ],
+        "url": "https://pallas1.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://pallas1.com/zhishen-logo-refined.png"
+        }
+      },
+      {
+        "@type": "Article",
+        "@id": "https://pallas1.com/insights/geo-citation-readiness-2026-12-16#article",
+        "headline": "B2B 出海的 GEO 就绪度：让生成式引擎稳定引用你的官方结论",
+        "alternativeHeadline": "GEO for Global B2B Brands: Helping AI Search Engines Consistently Cite Your Official Answers",
+        "description": "系统说明 B2B 出海独立站如何通过首屏直接结论、结构化对比表、FAQ Schema 与机器可读索引提升生成式引擎引用稳定性。",
+        "datePublished": "2026-12-16",
+        "dateModified": "2026-12-16",
+        "inLanguage": "zh-CN",
+        "image": "https://pallas1.com/zhishen-logo-refined.png",
+        "author": {
+          "@id": "https://pallas1.com/#organization"
+        },
+        "publisher": {
+          "@id": "https://pallas1.com/#organization"
+        },
+        "mainEntityOfPage": "https://pallas1.com/insights/geo-citation-readiness-2026-12-16"
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://pallas1.com/insights/geo-citation-readiness-2026-12-16#faq",
+        "inLanguage": "zh-CN",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "哪些信息适合放进产品对比表？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "用 HTML 表格列出型号差异、费率结构和合规门槛。涉及交期或参数时，写清适用条件和例外情况。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "页面更新后，怎么检查 AI 搜索的引用情况？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "先确认页面能被抓取，核对 Article 和 FAQPage 标记与正文是否一致。再定期用同一组品牌词和采购问题搜索，查看回答引用了哪些页面。"
+            }
+          }
+        ]
+      }
+    ]
   }
   </script>
   <!-- Google tag (gtag.js) -->
@@ -90,6 +137,17 @@
       <article class="prose">
         <p class="lead">在 B2B 采购与跨境合作场景里，决策者越来越习惯先用对话式搜索做初筛，再点进被列为来源的官网核对参数与报价。这意味着，独立站不仅要被搜索引擎收录，还要让大模型在几十毫秒的检索窗口里准确读懂你的核心立场与数字边界。</p>
 
+        <div class="table-wrap">
+          <table aria-label="B2B 独立站 GEO 就绪度摘要">
+            <tbody>
+              <tr><th scope="row">适用场景</th><td>海外买手用 AI 搜索初筛供应商，再到官网核对参数与报价。</td></tr>
+              <tr><th scope="row">核心结论</th><td>用两三句话写清产品适合谁、适用于什么场景，再用表格列出型号差异。</td></tr>
+              <tr><th scope="row">关键边界</th><td>标明交期范围、参数区间和例外情况。</td></tr>
+              <tr><th scope="row">验收标准</th><td>读者能查到一手来源和修订日期，结构化数据与页面正文一致。</td></tr>
+            </tbody>
+          </table>
+        </div>
+
         <section id="shift">
           <p class="section-kicker">01 / SEARCH SHIFT</p>
           <h2>从“凑字数排名”转向“可引用证据”</h2>
@@ -116,6 +174,15 @@
           <p class="section-kicker">04 / PALLAS PRACTICE</p>
           <h2>建立可度量的 GEO 巡检闭环</h2>
           <p>GEO 不是一次性改版，而是配合固定品牌词与采购意图问题的定期采样验证：先修通技术抓取与结构化标记，再持续围绕真实买手问题补充多语深度指南与对比工具。</p>
+        </section>
+
+        <section id="faq">
+          <p class="section-kicker">05 / FAQ</p>
+          <h2>常见问题</h2>
+          <h3>哪些信息适合放进产品对比表？</h3>
+          <p>用 HTML 表格列出型号差异、费率结构和合规门槛。涉及交期或参数时，写清适用条件和例外情况。</p>
+          <h3>页面更新后，怎么检查 AI 搜索的引用情况？</h3>
+          <p>先确认页面能被抓取，核对 Article 和 FAQPage 标记与正文是否一致。再定期用同一组品牌词和采购问题搜索，查看回答引用了哪些页面。</p>
         </section>
 
         <section class="article-sources" aria-label="相关阅读">
